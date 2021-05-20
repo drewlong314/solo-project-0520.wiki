@@ -18,7 +18,6 @@
 | id          | integer   | not null, primary key |
 | name    | string    | not null |
 | content     | string    | not null |
-| userId      | integer   | not null, foreign key |
 | notebookId    | integer    | not null, foreign key |
 | createdAt  | datetime  | not null |
 | updatedAt  | datetime  | not null | 
